@@ -1,11 +1,12 @@
-<div align="center">
+# Okafor & Associates — Solicitors & Barristers Website
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Official website for **Okafor & Associates**, led by Principal Partner **Chiemelie Williams Okafor, Esq.** (Barrister & Solicitor of the Supreme Court of Nigeria).
 
-  <h1>Built with AI Studio</h2>
+## Contact Details
+- **Telephone / WhatsApp:** 09160555855
+- **Email:** Jawukecaw139@gmail.com
 
-  <p>The fastest path from prompt to production with Gemini.</p>
-
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+## Publishing on GitHub Pages
+1. Create a new public repository on GitHub (e.g., `okafor-associates-solicitors`).
+2. Upload `index.html` and `README.md` to the root of the repository.
+3. Open **Settings > Pages**, choose the `main` branch and `/ (root)` folder, and click **Save**.
