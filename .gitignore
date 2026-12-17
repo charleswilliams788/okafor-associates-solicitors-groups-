@@ -14,6 +14,7 @@
 .externalNativeBuild
 .cxx
 local.properties
-.env
 debug.keystore
 .android-preview/
+config.bat
+node_modules
